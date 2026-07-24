@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0a0a0f;
+  color: #e2e8f0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232333;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #333346;
+}
+
+::selection {
+  background-color: #6366f1;
+  color: #ffffff;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-surface-border bg-surface-raised p-6;
+  }
+
+  .btn-primary {
+    @apply rounded-lg bg-accent px-4 py-2.5 text-sm font-medium text-white transition-all hover:bg-accent-hover active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply rounded-lg border border-surface-border bg-surface-overlay px-4 py-2.5 text-sm font-medium text-gray-300 transition-all hover:border-gray-500 hover:text-white active:scale-[0.98];
+  }
+
+  .btn-ghost {
+    @apply rounded-lg px-3 py-2 text-sm font-medium text-gray-400 transition-colors hover:bg-surface-overlay hover:text-white;
+  }
+
+  .btn-danger {
+    @apply rounded-lg bg-red-600/10 px-4 py-2.5 text-sm font-medium text-red-400 transition-all hover:bg-red-600/20 active:scale-[0.98];
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-surface-border bg-surface-overlay px-4 py-2.5 text-sm text-white placeholder-gray-500 transition-colors focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent;
+  }
+}
